@@ -1,1 +1,1 @@
-Welcome to the noir wiki!
+Welcome to the noir wiki for developers
