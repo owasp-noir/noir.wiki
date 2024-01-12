@@ -1,4 +1,5 @@
-Generate PR for homebrew-core
+1. Synk fork (https://github.com/hahwul/homebrew-core)
+2. Generate PR for homebrew-core
 
 ```bash
 brew bump-formula-pr --strict --version <VERSION> noir
