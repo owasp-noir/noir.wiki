@@ -3,7 +3,7 @@
 
 ```bash
 brew bump-formula-pr --strict --version <VERSION> noir
-# e.g brew bump-formula-pr --strict --version 0.11.0 noir
+# e.g brew bump-formula-pr --strict --version 0.12.2 noir
 ```
 
 Style check for homebrew-core
