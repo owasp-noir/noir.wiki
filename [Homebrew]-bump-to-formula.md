@@ -4,14 +4,14 @@
 
 ```bash
 brew bump-formula-pr --strict --version <VERSION> noir
-# e.g brew bump-formula-pr --strict --version 0.25.1 noir
+# e.g brew bump-formula-pr --strict --version 0.26.0 noir
 ```
 
 ## Troubleshoot
 ### The following should either be an alias or a rename, not both
 ```bash
 HOMEBREW_NO_INSTALL_FROM_API=1 brew update
-brew bump-formula-pr --strict --version 0.25.1 noir
+brew bump-formula-pr --strict --version 0.26.0 noir
 ```
 https://github.com/orgs/Homebrew/discussions/5140#discussioncomment-8513515
 
